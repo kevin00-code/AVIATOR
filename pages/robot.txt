@@ -1,0 +1,20 @@
+User-agent: *
+
+# Allow only the two public pages
+Allow: /pages/preview.php
+Allow: /index.php
+
+# Block everything else
+Disallow: /pages/dashboard.php
+Disallow: /pages/register.php
+Disallow: /pages/forgot-password.php
+Disallow: /pages/reset-password.php
+Disallow: /pages/logout.php
+Disallow: /pages/admin.php
+Disallow: /pages/admin-login.php
+Disallow: /pages/api/
+Disallow: /includes/
+Disallow: /assets/
+
+# Sitemap location (update domain when live)
+Sitemap: https://yourdomain.com/sitemap.xml
